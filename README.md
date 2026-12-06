@@ -7,9 +7,9 @@ Program Studi Informatika, Fakultas Teknik, Universitas Siliwangi (2026/2027)
 Aplikasi berbasis Java untuk mencatat penggunaan energi listrik perangkat elektronik, menghitung estimasi tagihan bulanan berdasarkan golongan tarif, mengidentifikasi perangkat paling boros, serta mensimulasikan kebijakan penghematan energi.
 
 ## Anggota Kelompok (Kelas AB)
-1. **Zaky Khoirullah** 257006111028 - Implementasi Kode OOP & GitHub
-2. **Moch Rafly Abdillah** 267006111032 - OOA OOD & Laporan
-3. **Muhammad Nasikha Rahman** 257006111058  - Pengujian & Video Demonstrasi
+1. **Zaky Khoirullah** 257006111028 - Implementasi Kode OOP Dan Pengujian video & GitHub
+2. **Moch Rafly Abdillah** 267006111032 - OOA & Laporan
+3. **Muhammad Nasikha Rahman** 257006111058  - OOD & PPT
 
 ## Penerapan Konsep PBO
 - **Abstraction & Encapsulation:** *Abstract class* `ElectronicDevice` dengan atribut `private` dan validasi input.
